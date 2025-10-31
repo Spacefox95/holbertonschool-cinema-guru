@@ -1,0 +1,34 @@
+.dashboard-page {
+  background-color: var(--grey-color);
+  min-height: 100vh;
+  padding: 20px 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.load-more-btn {
+  margin: 50px 0;
+  background-color: var(--red-color-dark, #d32f2f);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.load-more-btn:hover {
+  background-color: var(--red-color-dark, #f44336);
+}
+
+.movies-list {
+  justify-content: center;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  height: fit-content;
+
+}

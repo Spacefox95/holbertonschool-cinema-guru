@@ -1,0 +1,138 @@
+/* === HEADER === */
+.header-nav {
+  background-color: black;
+  width: 100%;
+  height: 62px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  top: 0;
+  position: fixed;
+  z-index: 1000;
+}
+
+.header-left {
+  color: white;
+  margin-left: 20px;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 62px;
+}
+
+.header-right img {
+  height: 41px;
+  width: 41px;
+  border: solid 3px var(--red-color-dark);
+  border-radius: 50%;
+  margin: 10px;
+}
+
+.header-right p {
+  font-size: 16px;
+  color: white;
+}
+
+.header-logout {
+  color: var(--red-color-dark);
+  margin: 20px;
+  cursor: pointer;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  position: fixed;
+  top: 62px; /* Below header */
+  left: 0;
+  background-color: var(--red-color-dark);
+  color: white;
+  width: 50px;
+  height: calc(100dvh - 62px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  z-index: 999;
+}
+
+/* Expand on hover */
+.sidebar:hover {
+  width: 220px;
+}
+
+/* === NAVIGATION LIST === */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.sidebar-list li {
+  position: relative;
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.sidebar-list li:hover,
+.sidebar-list li.active {
+  background-color: var(--red-color-light);
+}
+
+/* Always show icon */
+.sidebar-list svg {
+  font-size: 18px;
+  min-width: 24px;
+  text-align: center;
+}
+
+/* Text label (hidden by default) */
+.sidebar-list span {
+  display: none;
+  transition: opacity 0.2s ease;
+}
+
+.sidebar:hover .sidebar-list span {
+  display: inline;
+}
+
+/* === ACTIVITY SECTION === */
+.sidebar-activity {
+  padding: 10px 15px;
+  background-color: rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+}
+
+.sidebar-list .arrow {
+  position: absolute;
+  right: 10px;
+  opacity: 0;
+  transform: translateX(5px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-list li:hover .arrow {
+  opacity: 1;
+  transform: translateX(0);
+}

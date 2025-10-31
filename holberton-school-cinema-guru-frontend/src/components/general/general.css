@@ -1,0 +1,83 @@
+input {
+  margin-bottom: 20px;
+  display: flex;
+  border-bottom: solid 2px var(--red-color-dark);
+  width: 354px;
+  height: 21px;
+}
+
+select {
+  display: flex;
+  flex-direction: row;
+  color: white;
+  font-size: 16px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border: none;
+  border-bottom: solid 2px var(--red-color-dark);
+  background-color: var(--grey-color);
+  width: 200px;
+  height: 22px;
+}
+
+.input-icon {
+  margin-right: 10px;
+  opacity: 50%;
+}
+
+button {
+  border: none;
+}
+
+.auth-submit {
+  position: relative;
+  margin-top: 10px;
+  margin-left: 255px;
+  border-radius: 0;
+  display: flex;
+  background-color: var(--red-color-dark);
+  width: 104px;
+  height: 34px;
+  color: white;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: 15px;
+}
+
+.btn.auth-tab {
+  font-weight: lighter;
+  height: 48px;
+  border-radius: 0;
+  width: 225px;
+  justify-content: center;
+  display: flex;
+  background-color: var(--red-color-dark);
+  color: white;
+  align-items: center;
+}
+
+.btn.auth-tab.active {
+  border-radius: 0;
+  display: flex;
+  background-color: var(--red-color-light);
+  color: white;
+  justify-content: center;
+  text-align: center;
+}
+
+.searchBar-wrapper {
+  width: 535px;
+  height: 28px;
+}
+
+.searchbar-input {
+  background-color: #2c2c2c;
+  width: 100%;
+	padding-left: 25px;
+  height: 100%;
+	margin: 30px;
+  font-size: 16px;
+  border-radius: 15px;
+  border-bottom: none;
+}
